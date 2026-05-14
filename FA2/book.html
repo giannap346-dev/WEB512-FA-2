@@ -1,0 +1,43 @@
+<head>
+	<title>Urban Grill | Book</title>
+	<link rel="stylesheet" href="style.css">
+</head>
+<body class="book-page">
+
+  <header>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="specials.html">Specials</a></li>
+        <li><a href="book.html">Book</a></li>
+      </ul>
+    </nav>
+	<button class="dark-toggle" onclick="toggleDarkMode()"> Dark Mode</button>
+  </header>
+
+  <section class="booking">
+    <h2>Book a Table</h2>
+    <form id="bookingForm">
+      <input type="text" placeholder="Full Name" required>
+      <input type="email" placeholder="Email" required>
+      <input type="date" required>
+      <input type="time" required>
+      <input type="number" placeholder="Guests" min="1" required>
+      <button type="submit">Reserve</button>
+    </form>
+
+    <div class="contact-info">
+      <p>Email: info@urbangrill.com</p>
+      <p>Phone: +27 41 456 3789</p>
+      <p>Location: Sunridge Park, Gqeberha, SA</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 Urban Grill | Designed by Gianna</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
